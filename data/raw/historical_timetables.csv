@@ -1,0 +1,501 @@
+schedule_id,teacher_id,subject_id,classroom_id,day,time_slot,semester,quality_score,student_count
+1,T008,Biology,C003,Monday,9:00-10:00,Fall2024,0.9,23
+2,T002,Mathematics,C002,Friday,9:00-10:00,Fall2023,0.84,27
+3,T007,Economics,C007,Friday,14:00-15:00,Fall2023,0.51,34
+4,T001,Chemistry,C012,Friday,11:00-12:00,Spring2024,0.92,30
+5,T011,Physics,C002,Wednesday,10:00-11:00,Spring2024,0.69,23
+6,T009,Mathematics,C012,Wednesday,16:00-17:00,Spring2024,0.64,37
+7,T010,Physical Education,C015,Monday,12:00-13:00,Spring2024,0.33,38
+8,T008,English,C002,Tuesday,15:00-16:00,Fall2023,0.53,23
+9,T012,Chemistry,C006,Thursday,11:00-12:00,Spring2024,0.78,26
+10,T003,Physical Education,C011,Wednesday,15:00-16:00,Fall2023,0.87,37
+11,T009,Economics,C004,Tuesday,10:00-11:00,Fall2024,0.78,30
+12,T011,Geography,C005,Monday,10:00-11:00,Fall2023,0.93,26
+13,T016,Geography,C015,Friday,15:00-16:00,Fall2024,0.53,34
+14,T018,Economics,C005,Tuesday,11:00-12:00,Fall2024,0.66,38
+15,T008,Chemistry,C009,Thursday,14:00-15:00,Spring2024,0.66,22
+16,T006,Geography,C010,Monday,16:00-17:00,Fall2023,0.54,32
+17,T017,English,C009,Thursday,14:00-15:00,Fall2023,0.9,41
+18,T009,History,C002,Monday,15:00-16:00,Spring2024,0.85,33
+19,T009,Economics,C013,Tuesday,12:00-13:00,Fall2023,0.3,36
+20,T017,Physical Education,C004,Monday,16:00-17:00,Fall2023,0.75,31
+21,T017,Mathematics,C010,Tuesday,14:00-15:00,Spring2024,0.88,35
+22,T010,Biology,C001,Monday,9:00-10:00,Fall2023,0.97,38
+23,T003,Economics,C013,Monday,9:00-10:00,Fall2023,0.89,24
+24,T017,Physical Education,C007,Thursday,14:00-15:00,Fall2023,0.57,37
+25,T012,Computer Science,C015,Tuesday,15:00-16:00,Fall2024,0.62,34
+26,T011,Mathematics,C010,Monday,10:00-11:00,Fall2024,0.69,27
+27,T002,Biology,C002,Friday,10:00-11:00,Fall2023,0.6,30
+28,T016,Biology,C009,Monday,14:00-15:00,Fall2023,0.6,43
+29,T016,Geography,C004,Friday,14:00-15:00,Fall2023,0.69,23
+30,T015,Mathematics,C011,Thursday,11:00-12:00,Fall2024,0.77,40
+31,T011,Physics,C004,Monday,9:00-10:00,Fall2023,0.76,26
+32,T006,English,C008,Friday,12:00-13:00,Fall2023,0.36,22
+33,T018,Physics,C001,Thursday,16:00-17:00,Fall2024,0.84,37
+34,T008,Chemistry,C007,Monday,9:00-10:00,Spring2024,0.97,35
+35,T002,Chemistry,C007,Tuesday,16:00-17:00,Fall2023,0.66,32
+36,T010,Geography,C012,Wednesday,16:00-17:00,Fall2024,0.81,45
+37,T005,Biology,C005,Friday,15:00-16:00,Fall2023,0.69,21
+38,T011,Mathematics,C001,Friday,15:00-16:00,Fall2024,0.62,35
+39,T002,Economics,C002,Friday,16:00-17:00,Fall2023,0.61,22
+40,T008,Geography,C002,Friday,9:00-10:00,Fall2024,0.87,27
+41,T003,Geography,C011,Friday,14:00-15:00,Fall2024,0.52,38
+42,T007,History,C004,Friday,11:00-12:00,Spring2024,0.97,32
+43,T015,History,C015,Tuesday,15:00-16:00,Fall2023,0.76,20
+44,T004,Physics,C009,Thursday,14:00-15:00,Fall2023,0.9,36
+45,T003,Biology,C006,Wednesday,10:00-11:00,Spring2024,0.97,25
+46,T010,Physical Education,C013,Thursday,16:00-17:00,Fall2024,0.72,36
+47,T010,Physics,C015,Monday,15:00-16:00,Fall2023,0.83,28
+48,T005,English,C005,Monday,9:00-10:00,Fall2024,0.9,26
+49,T009,Economics,C008,Wednesday,10:00-11:00,Spring2024,0.87,21
+50,T009,Mathematics,C001,Monday,15:00-16:00,Spring2024,0.67,44
+51,T006,Computer Science,C009,Tuesday,15:00-16:00,Fall2024,0.89,33
+52,T005,Economics,C001,Friday,9:00-10:00,Spring2024,0.64,38
+53,T002,English,C006,Friday,10:00-11:00,Fall2023,0.77,31
+54,T004,History,C013,Tuesday,15:00-16:00,Fall2024,0.6,33
+55,T008,Chemistry,C013,Friday,15:00-16:00,Fall2023,0.46,33
+56,T011,Geography,C013,Monday,10:00-11:00,Fall2024,0.89,43
+57,T004,Geography,C014,Tuesday,11:00-12:00,Fall2023,0.66,35
+58,T015,History,C005,Tuesday,10:00-11:00,Fall2023,0.93,27
+59,T011,English,C014,Monday,15:00-16:00,Fall2023,0.58,44
+60,T013,Economics,C006,Wednesday,11:00-12:00,Fall2023,0.86,23
+61,T009,Mathematics,C002,Wednesday,10:00-11:00,Fall2024,0.83,33
+62,T014,Physical Education,C009,Wednesday,15:00-16:00,Fall2023,0.81,32
+63,T014,Mathematics,C009,Friday,10:00-11:00,Fall2024,0.7,41
+64,T011,Physical Education,C006,Tuesday,11:00-12:00,Fall2024,0.77,23
+65,T014,History,C007,Wednesday,14:00-15:00,Fall2024,0.62,29
+66,T013,Chemistry,C010,Friday,10:00-11:00,Fall2024,0.68,29
+67,T010,English,C004,Thursday,14:00-15:00,Spring2024,0.83,45
+68,T015,Computer Science,C008,Friday,14:00-15:00,Fall2024,0.76,26
+69,T006,Physics,C005,Friday,12:00-13:00,Fall2024,0.62,41
+70,T008,English,C004,Friday,11:00-12:00,Fall2023,0.64,24
+71,T016,Physical Education,C014,Monday,9:00-10:00,Fall2023,0.7,34
+72,T013,Computer Science,C007,Thursday,15:00-16:00,Fall2023,0.73,24
+73,T004,Geography,C004,Monday,16:00-17:00,Fall2023,0.84,45
+74,T008,Physics,C008,Friday,12:00-13:00,Fall2023,0.32,45
+75,T018,Physical Education,C006,Thursday,15:00-16:00,Spring2024,0.71,39
+76,T018,Computer Science,C015,Friday,12:00-13:00,Fall2023,0.63,43
+77,T008,English,C013,Thursday,12:00-13:00,Fall2024,0.4,35
+78,T010,Biology,C005,Tuesday,11:00-12:00,Spring2024,0.78,30
+79,T008,Geography,C012,Friday,9:00-10:00,Fall2023,0.66,42
+80,T011,Economics,C008,Tuesday,9:00-10:00,Spring2024,0.77,21
+81,T019,Mathematics,C014,Tuesday,16:00-17:00,Fall2024,0.67,32
+82,T010,Geography,C014,Thursday,9:00-10:00,Spring2024,0.98,37
+83,T008,Computer Science,C004,Friday,16:00-17:00,Spring2024,0.64,33
+84,T013,Chemistry,C014,Thursday,9:00-10:00,Spring2024,0.76,24
+85,T013,Physical Education,C010,Friday,14:00-15:00,Fall2024,0.51,20
+86,T015,Chemistry,C001,Monday,15:00-16:00,Spring2024,0.67,32
+87,T011,Geography,C005,Wednesday,10:00-11:00,Spring2024,0.78,28
+88,T018,Mathematics,C006,Monday,12:00-13:00,Fall2023,0.31,40
+89,T002,Mathematics,C004,Monday,16:00-17:00,Fall2023,0.88,20
+90,T016,Physics,C010,Friday,10:00-11:00,Fall2023,0.7,34
+91,T020,Physical Education,C012,Wednesday,16:00-17:00,Fall2024,0.65,23
+92,T001,English,C010,Tuesday,11:00-12:00,Fall2024,0.64,32
+93,T019,Biology,C002,Thursday,15:00-16:00,Fall2024,0.58,44
+94,T004,Physical Education,C013,Wednesday,16:00-17:00,Fall2023,0.77,31
+95,T003,Economics,C011,Friday,12:00-13:00,Spring2024,0.56,20
+96,T014,History,C011,Thursday,16:00-17:00,Spring2024,0.7,42
+97,T017,English,C010,Tuesday,12:00-13:00,Fall2024,0.37,44
+98,T019,English,C006,Thursday,12:00-13:00,Fall2023,0.47,22
+99,T015,Physical Education,C010,Wednesday,12:00-13:00,Fall2024,0.4,32
+100,T011,Chemistry,C008,Wednesday,9:00-10:00,Fall2023,0.8,31
+101,T020,English,C009,Wednesday,11:00-12:00,Fall2023,0.71,36
+102,T014,Computer Science,C009,Tuesday,9:00-10:00,Fall2023,0.7,42
+103,T015,Mathematics,C002,Thursday,15:00-16:00,Spring2024,0.78,27
+104,T019,History,C008,Thursday,15:00-16:00,Fall2024,0.6,36
+105,T018,History,C006,Wednesday,12:00-13:00,Fall2024,0.7,34
+106,T004,Biology,C006,Wednesday,11:00-12:00,Fall2023,0.7,43
+107,T007,Biology,C012,Friday,16:00-17:00,Spring2024,0.68,28
+108,T010,Physics,C014,Friday,16:00-17:00,Fall2023,0.61,29
+109,T001,Economics,C003,Tuesday,11:00-12:00,Spring2024,0.67,21
+110,T005,Computer Science,C002,Monday,14:00-15:00,Fall2023,0.62,38
+111,T011,Chemistry,C001,Wednesday,12:00-13:00,Spring2024,0.49,35
+112,T016,Physics,C010,Monday,16:00-17:00,Fall2024,0.53,41
+113,T019,English,C002,Monday,10:00-11:00,Fall2023,0.66,23
+114,T020,Physical Education,C004,Friday,16:00-17:00,Fall2024,0.57,32
+115,T019,Geography,C005,Thursday,12:00-13:00,Fall2024,0.42,39
+116,T004,Biology,C011,Monday,14:00-15:00,Fall2023,0.88,28
+117,T018,Physics,C003,Monday,10:00-11:00,Fall2023,0.7,33
+118,T010,Mathematics,C004,Thursday,15:00-16:00,Spring2024,0.74,42
+119,T003,Biology,C015,Wednesday,15:00-16:00,Spring2024,0.84,45
+120,T007,Geography,C002,Friday,15:00-16:00,Fall2024,0.72,27
+121,T003,Mathematics,C003,Tuesday,11:00-12:00,Spring2024,0.93,39
+122,T015,English,C012,Friday,11:00-12:00,Spring2024,0.78,28
+123,T003,Physical Education,C001,Friday,14:00-15:00,Spring2024,0.7,43
+124,T003,Biology,C011,Wednesday,14:00-15:00,Fall2024,0.6,38
+125,T009,Physical Education,C001,Monday,16:00-17:00,Fall2023,0.77,35
+126,T009,Chemistry,C010,Friday,15:00-16:00,Spring2024,0.58,40
+127,T014,History,C006,Thursday,9:00-10:00,Fall2024,0.79,23
+128,T016,English,C011,Tuesday,11:00-12:00,Spring2024,0.76,44
+129,T011,English,C006,Friday,9:00-10:00,Fall2023,0.78,44
+130,T001,Economics,C008,Thursday,16:00-17:00,Spring2024,0.71,21
+131,T016,Computer Science,C013,Tuesday,14:00-15:00,Fall2023,0.64,26
+132,T010,Computer Science,C015,Wednesday,14:00-15:00,Fall2024,0.55,35
+133,T020,Biology,C012,Monday,9:00-10:00,Fall2023,0.99,29
+134,T003,Biology,C014,Friday,9:00-10:00,Fall2023,0.82,34
+135,T016,English,C009,Monday,15:00-16:00,Fall2024,0.83,28
+136,T016,Biology,C008,Thursday,16:00-17:00,Fall2024,0.69,24
+137,T017,Chemistry,C014,Thursday,10:00-11:00,Fall2023,0.97,28
+138,T017,English,C014,Thursday,11:00-12:00,Fall2023,0.97,29
+139,T016,Chemistry,C008,Wednesday,16:00-17:00,Fall2024,0.73,35
+140,T018,Geography,C008,Wednesday,11:00-12:00,Spring2024,0.82,26
+141,T014,Mathematics,C006,Tuesday,14:00-15:00,Fall2024,0.65,35
+142,T005,Computer Science,C001,Thursday,12:00-13:00,Fall2023,0.7,36
+143,T015,Physics,C009,Friday,11:00-12:00,Spring2024,0.95,20
+144,T005,Physics,C008,Tuesday,12:00-13:00,Spring2024,0.65,30
+145,T003,History,C014,Friday,15:00-16:00,Fall2024,0.56,37
+146,T016,Economics,C001,Thursday,11:00-12:00,Fall2024,0.85,22
+147,T010,Biology,C012,Tuesday,15:00-16:00,Fall2023,0.77,33
+148,T004,Computer Science,C003,Monday,16:00-17:00,Fall2024,0.75,29
+149,T002,English,C006,Monday,9:00-10:00,Spring2024,0.73,33
+150,T019,Chemistry,C003,Tuesday,10:00-11:00,Fall2023,0.81,22
+151,T008,Computer Science,C015,Friday,16:00-17:00,Fall2024,0.55,24
+152,T015,English,C011,Tuesday,12:00-13:00,Fall2023,0.56,45
+153,T006,Physics,C008,Thursday,11:00-12:00,Spring2024,0.87,38
+154,T009,Computer Science,C014,Wednesday,15:00-16:00,Spring2024,0.88,26
+155,T008,Geography,C010,Thursday,16:00-17:00,Spring2024,0.69,38
+156,T013,English,C001,Wednesday,15:00-16:00,Fall2024,0.62,41
+157,T010,Biology,C010,Monday,14:00-15:00,Spring2024,0.8,27
+158,T005,Physics,C015,Tuesday,14:00-15:00,Fall2024,0.6,40
+159,T002,Physical Education,C006,Monday,11:00-12:00,Fall2024,0.92,24
+160,T014,Chemistry,C004,Monday,11:00-12:00,Fall2023,0.73,45
+161,T009,Chemistry,C005,Friday,11:00-12:00,Spring2024,0.81,45
+162,T004,Computer Science,C002,Wednesday,15:00-16:00,Fall2023,0.85,44
+163,T013,Economics,C006,Tuesday,16:00-17:00,Fall2023,0.77,45
+164,T004,Computer Science,C006,Thursday,9:00-10:00,Fall2024,0.71,43
+165,T012,Physics,C011,Wednesday,14:00-15:00,Fall2023,0.65,35
+166,T018,History,C015,Monday,14:00-15:00,Fall2024,0.85,27
+167,T010,Geography,C002,Monday,15:00-16:00,Fall2023,0.83,21
+168,T004,Physics,C004,Monday,11:00-12:00,Fall2024,1.0,24
+169,T018,Geography,C010,Thursday,12:00-13:00,Fall2024,0.45,43
+170,T016,Physical Education,C007,Tuesday,12:00-13:00,Spring2024,0.56,21
+171,T008,History,C002,Wednesday,10:00-11:00,Fall2024,0.78,31
+172,T013,English,C004,Friday,15:00-16:00,Fall2023,0.54,34
+173,T020,Mathematics,C001,Monday,15:00-16:00,Spring2024,0.58,27
+174,T003,Economics,C004,Tuesday,16:00-17:00,Fall2024,0.73,26
+175,T020,Mathematics,C005,Tuesday,11:00-12:00,Fall2023,0.91,24
+176,T004,Mathematics,C003,Friday,11:00-12:00,Fall2023,0.92,31
+177,T006,English,C001,Tuesday,14:00-15:00,Fall2023,0.63,43
+178,T003,Computer Science,C008,Thursday,14:00-15:00,Spring2024,0.55,36
+179,T008,Physical Education,C001,Friday,9:00-10:00,Fall2024,0.78,45
+180,T001,Mathematics,C008,Friday,11:00-12:00,Spring2024,0.78,33
+181,T015,Physics,C015,Monday,12:00-13:00,Fall2023,0.58,30
+182,T009,Physical Education,C011,Friday,10:00-11:00,Fall2024,0.63,37
+183,T017,English,C008,Wednesday,12:00-13:00,Fall2024,0.7,39
+184,T004,Economics,C012,Thursday,9:00-10:00,Fall2023,0.92,33
+185,T015,Geography,C007,Thursday,10:00-11:00,Fall2024,0.77,23
+186,T009,History,C003,Wednesday,12:00-13:00,Fall2024,0.43,35
+187,T003,Geography,C002,Monday,9:00-10:00,Fall2024,0.93,43
+188,T002,Physical Education,C009,Wednesday,16:00-17:00,Fall2024,0.55,30
+189,T014,Mathematics,C005,Monday,12:00-13:00,Fall2024,0.44,29
+190,T007,Chemistry,C011,Wednesday,9:00-10:00,Spring2024,0.83,27
+191,T012,Physics,C013,Monday,11:00-12:00,Spring2024,0.94,38
+192,T018,Physical Education,C010,Tuesday,16:00-17:00,Fall2024,0.67,40
+193,T009,Mathematics,C003,Friday,9:00-10:00,Spring2024,0.84,42
+194,T006,Chemistry,C010,Wednesday,11:00-12:00,Fall2024,0.74,32
+195,T001,Physics,C012,Monday,10:00-11:00,Fall2024,0.9,26
+196,T006,History,C005,Thursday,12:00-13:00,Fall2024,0.48,30
+197,T002,Chemistry,C003,Friday,14:00-15:00,Fall2024,0.53,21
+198,T014,Computer Science,C010,Monday,11:00-12:00,Spring2024,0.78,33
+199,T004,History,C007,Wednesday,10:00-11:00,Fall2023,0.9,29
+200,T010,Mathematics,C004,Friday,12:00-13:00,Spring2024,0.51,39
+201,T007,Chemistry,C013,Monday,9:00-10:00,Spring2024,0.68,29
+202,T014,Chemistry,C003,Wednesday,9:00-10:00,Spring2024,0.6,37
+203,T012,Physics,C007,Tuesday,14:00-15:00,Fall2024,0.72,21
+204,T003,History,C010,Thursday,9:00-10:00,Spring2024,0.78,38
+205,T010,Physics,C007,Thursday,15:00-16:00,Fall2023,0.76,30
+206,T015,History,C002,Tuesday,16:00-17:00,Spring2024,0.88,23
+207,T017,Physics,C007,Tuesday,12:00-13:00,Spring2024,0.54,43
+208,T006,Physics,C009,Wednesday,10:00-11:00,Fall2024,0.73,23
+209,T012,History,C012,Friday,14:00-15:00,Fall2024,0.58,24
+210,T007,Chemistry,C010,Tuesday,9:00-10:00,Fall2023,0.66,44
+211,T016,Computer Science,C013,Monday,10:00-11:00,Fall2024,0.98,44
+212,T019,Physical Education,C006,Friday,12:00-13:00,Fall2024,0.57,30
+213,T015,English,C013,Tuesday,12:00-13:00,Spring2024,0.33,38
+214,T010,Computer Science,C008,Monday,11:00-12:00,Fall2023,0.8,21
+215,T003,Physical Education,C010,Wednesday,16:00-17:00,Fall2024,0.61,32
+216,T002,Computer Science,C015,Thursday,14:00-15:00,Fall2024,0.72,40
+217,T017,Chemistry,C001,Tuesday,11:00-12:00,Spring2024,0.84,23
+218,T006,Mathematics,C004,Wednesday,15:00-16:00,Fall2024,0.53,34
+219,T006,History,C006,Thursday,14:00-15:00,Spring2024,0.71,32
+220,T020,Mathematics,C013,Thursday,16:00-17:00,Fall2024,0.64,40
+221,T018,Geography,C005,Wednesday,9:00-10:00,Spring2024,0.73,43
+222,T003,Physical Education,C011,Friday,16:00-17:00,Fall2023,0.46,31
+223,T013,Chemistry,C010,Wednesday,15:00-16:00,Fall2024,0.78,22
+224,T011,Chemistry,C011,Wednesday,14:00-15:00,Fall2024,0.65,43
+225,T014,Economics,C006,Friday,9:00-10:00,Fall2023,0.86,31
+226,T011,Computer Science,C004,Wednesday,10:00-11:00,Fall2023,0.98,24
+227,T004,Economics,C013,Tuesday,9:00-10:00,Fall2024,0.72,43
+228,T020,Chemistry,C010,Friday,9:00-10:00,Spring2024,0.86,24
+229,T020,Chemistry,C012,Tuesday,10:00-11:00,Spring2024,0.93,21
+230,T008,Computer Science,C010,Thursday,11:00-12:00,Spring2024,0.87,44
+231,T010,Computer Science,C015,Thursday,10:00-11:00,Fall2023,0.81,31
+232,T010,Geography,C009,Friday,12:00-13:00,Fall2024,0.48,33
+233,T020,Chemistry,C014,Tuesday,16:00-17:00,Spring2024,0.58,21
+234,T004,Economics,C014,Thursday,16:00-17:00,Fall2023,0.65,29
+235,T015,Economics,C003,Monday,16:00-17:00,Spring2024,0.56,22
+236,T012,Mathematics,C007,Tuesday,16:00-17:00,Fall2023,0.68,32
+237,T003,History,C004,Friday,11:00-12:00,Fall2023,0.69,30
+238,T011,Chemistry,C003,Monday,16:00-17:00,Fall2023,0.79,29
+239,T016,Computer Science,C010,Thursday,15:00-16:00,Fall2023,0.83,22
+240,T005,Economics,C012,Monday,11:00-12:00,Fall2024,0.69,36
+241,T008,English,C002,Thursday,9:00-10:00,Fall2023,0.91,27
+242,T015,Physics,C002,Thursday,15:00-16:00,Spring2024,0.82,39
+243,T019,Biology,C012,Friday,9:00-10:00,Fall2023,0.85,29
+244,T008,Physical Education,C007,Thursday,9:00-10:00,Fall2023,0.85,41
+245,T003,Economics,C009,Monday,14:00-15:00,Fall2024,0.89,45
+246,T016,Mathematics,C011,Friday,14:00-15:00,Spring2024,0.51,31
+247,T003,History,C004,Wednesday,15:00-16:00,Fall2024,0.51,41
+248,T011,Chemistry,C001,Monday,16:00-17:00,Spring2024,0.73,37
+249,T015,Computer Science,C011,Wednesday,16:00-17:00,Fall2023,0.76,45
+250,T015,Mathematics,C005,Tuesday,9:00-10:00,Fall2023,0.89,21
+251,T010,Economics,C007,Tuesday,9:00-10:00,Fall2024,0.73,35
+252,T007,English,C006,Wednesday,9:00-10:00,Fall2023,0.9,40
+253,T012,Geography,C015,Wednesday,11:00-12:00,Spring2024,0.65,43
+254,T006,Computer Science,C012,Thursday,12:00-13:00,Spring2024,0.44,31
+255,T014,Physics,C007,Friday,11:00-12:00,Fall2024,0.92,25
+256,T003,History,C011,Friday,11:00-12:00,Spring2024,0.73,29
+257,T006,Computer Science,C006,Thursday,14:00-15:00,Spring2024,0.79,21
+258,T009,Mathematics,C002,Wednesday,14:00-15:00,Fall2024,0.9,40
+259,T006,Mathematics,C003,Thursday,11:00-12:00,Fall2024,0.81,41
+260,T008,History,C006,Thursday,9:00-10:00,Spring2024,0.65,38
+261,T015,History,C006,Monday,14:00-15:00,Spring2024,0.56,44
+262,T012,Geography,C006,Monday,14:00-15:00,Fall2024,0.56,28
+263,T006,Computer Science,C009,Tuesday,9:00-10:00,Spring2024,0.61,37
+264,T015,Biology,C010,Monday,11:00-12:00,Spring2024,0.91,42
+265,T003,Computer Science,C003,Thursday,10:00-11:00,Fall2024,0.65,34
+266,T011,History,C012,Monday,16:00-17:00,Fall2023,0.77,37
+267,T006,Chemistry,C013,Friday,11:00-12:00,Spring2024,0.96,36
+268,T005,Biology,C013,Tuesday,9:00-10:00,Spring2024,0.99,20
+269,T015,Economics,C003,Wednesday,14:00-15:00,Fall2024,0.73,22
+270,T016,Economics,C007,Monday,11:00-12:00,Spring2024,0.76,38
+271,T003,Computer Science,C008,Monday,10:00-11:00,Fall2024,0.99,36
+272,T018,Physical Education,C003,Wednesday,10:00-11:00,Fall2023,0.95,33
+273,T004,Economics,C003,Friday,16:00-17:00,Spring2024,0.42,25
+274,T008,History,C009,Tuesday,11:00-12:00,Spring2024,0.97,22
+275,T018,English,C003,Wednesday,10:00-11:00,Fall2024,0.85,29
+276,T006,Physical Education,C010,Friday,14:00-15:00,Fall2023,0.54,25
+277,T011,Physical Education,C001,Friday,15:00-16:00,Fall2023,0.76,22
+278,T009,Biology,C013,Monday,15:00-16:00,Fall2024,0.81,33
+279,T018,English,C011,Friday,15:00-16:00,Spring2024,0.41,35
+280,T013,English,C008,Tuesday,16:00-17:00,Fall2023,0.82,42
+281,T016,Computer Science,C004,Monday,10:00-11:00,Spring2024,0.78,39
+282,T011,History,C007,Tuesday,11:00-12:00,Fall2023,0.94,44
+283,T011,Biology,C008,Wednesday,14:00-15:00,Fall2023,0.72,28
+284,T002,English,C007,Thursday,10:00-11:00,Fall2024,0.66,33
+285,T011,Physical Education,C012,Tuesday,16:00-17:00,Spring2024,0.86,26
+286,T015,Computer Science,C015,Tuesday,12:00-13:00,Spring2024,0.7,35
+287,T017,Computer Science,C004,Monday,9:00-10:00,Fall2023,0.98,38
+288,T016,Physical Education,C015,Wednesday,9:00-10:00,Fall2024,0.62,41
+289,T004,Geography,C003,Thursday,11:00-12:00,Spring2024,0.81,43
+290,T002,Geography,C001,Wednesday,16:00-17:00,Fall2024,0.66,37
+291,T003,Geography,C009,Tuesday,11:00-12:00,Spring2024,0.82,44
+292,T020,Physical Education,C002,Friday,11:00-12:00,Fall2023,0.93,23
+293,T011,Economics,C006,Thursday,11:00-12:00,Fall2023,0.92,26
+294,T002,Mathematics,C001,Friday,14:00-15:00,Fall2023,0.66,42
+295,T015,Chemistry,C010,Wednesday,16:00-17:00,Fall2024,0.69,24
+296,T013,Physical Education,C012,Wednesday,14:00-15:00,Spring2024,0.63,38
+297,T018,Computer Science,C012,Wednesday,14:00-15:00,Fall2024,0.83,29
+298,T011,Physics,C007,Thursday,16:00-17:00,Fall2024,0.51,29
+299,T019,Physical Education,C004,Monday,14:00-15:00,Fall2024,0.69,21
+300,T020,Geography,C003,Friday,12:00-13:00,Fall2024,0.37,27
+301,T004,Biology,C001,Monday,14:00-15:00,Spring2024,0.88,30
+302,T007,Geography,C009,Thursday,10:00-11:00,Fall2024,0.77,35
+303,T007,Economics,C006,Monday,15:00-16:00,Fall2024,0.56,35
+304,T006,Computer Science,C015,Friday,12:00-13:00,Fall2024,0.43,30
+305,T009,Physical Education,C008,Friday,11:00-12:00,Fall2023,0.87,27
+306,T010,English,C012,Wednesday,14:00-15:00,Fall2023,0.62,42
+307,T018,English,C005,Thursday,11:00-12:00,Fall2023,0.79,38
+308,T013,History,C013,Friday,12:00-13:00,Fall2023,0.66,29
+309,T003,History,C015,Monday,11:00-12:00,Spring2024,0.98,40
+310,T007,Economics,C005,Wednesday,15:00-16:00,Fall2024,0.69,42
+311,T019,Biology,C004,Wednesday,10:00-11:00,Fall2023,0.64,41
+312,T002,Physics,C007,Friday,10:00-11:00,Spring2024,0.86,42
+313,T005,Mathematics,C009,Thursday,9:00-10:00,Fall2023,0.87,33
+314,T010,History,C005,Thursday,12:00-13:00,Fall2024,0.56,21
+315,T018,Mathematics,C015,Monday,15:00-16:00,Fall2023,0.73,33
+316,T013,Computer Science,C003,Tuesday,9:00-10:00,Fall2024,1.0,29
+317,T020,Physics,C015,Monday,9:00-10:00,Spring2024,0.72,29
+318,T016,Chemistry,C014,Thursday,15:00-16:00,Fall2024,0.72,34
+319,T011,Chemistry,C012,Wednesday,10:00-11:00,Spring2024,0.92,40
+320,T011,English,C010,Wednesday,15:00-16:00,Fall2024,0.57,44
+321,T013,Geography,C009,Tuesday,10:00-11:00,Spring2024,0.84,22
+322,T005,Computer Science,C006,Thursday,15:00-16:00,Fall2023,0.54,20
+323,T009,History,C005,Wednesday,12:00-13:00,Fall2024,0.39,43
+324,T012,Biology,C001,Friday,9:00-10:00,Fall2024,0.7,23
+325,T017,English,C012,Thursday,11:00-12:00,Fall2023,0.66,40
+326,T008,Chemistry,C008,Wednesday,11:00-12:00,Fall2023,0.85,34
+327,T018,Computer Science,C013,Friday,11:00-12:00,Fall2024,0.77,45
+328,T020,Physics,C009,Tuesday,16:00-17:00,Spring2024,0.6,36
+329,T004,Mathematics,C014,Wednesday,9:00-10:00,Fall2024,0.97,36
+330,T006,History,C014,Tuesday,14:00-15:00,Fall2024,0.71,34
+331,T019,Computer Science,C002,Monday,15:00-16:00,Fall2024,0.58,34
+332,T014,Computer Science,C010,Monday,12:00-13:00,Fall2023,0.35,37
+333,T001,Geography,C005,Thursday,15:00-16:00,Fall2023,0.82,43
+334,T014,History,C012,Tuesday,14:00-15:00,Fall2023,0.53,37
+335,T016,Mathematics,C005,Monday,9:00-10:00,Spring2024,0.99,25
+336,T014,History,C015,Tuesday,16:00-17:00,Spring2024,0.76,34
+337,T018,Chemistry,C011,Thursday,12:00-13:00,Spring2024,0.33,23
+338,T005,Biology,C014,Tuesday,14:00-15:00,Fall2023,0.66,44
+339,T018,Geography,C009,Monday,11:00-12:00,Spring2024,0.79,27
+340,T009,Biology,C015,Tuesday,12:00-13:00,Fall2024,0.44,44
+341,T014,Physical Education,C013,Monday,9:00-10:00,Fall2023,0.92,27
+342,T002,Computer Science,C010,Tuesday,9:00-10:00,Fall2024,0.64,42
+343,T013,Computer Science,C004,Monday,10:00-11:00,Fall2024,0.9,26
+344,T010,Biology,C014,Monday,10:00-11:00,Fall2024,0.8,38
+345,T011,Biology,C005,Wednesday,14:00-15:00,Fall2023,0.74,41
+346,T009,Mathematics,C009,Friday,10:00-11:00,Fall2024,0.77,43
+347,T018,Computer Science,C001,Tuesday,15:00-16:00,Spring2024,0.77,40
+348,T014,Geography,C003,Thursday,16:00-17:00,Spring2024,0.71,32
+349,T008,Biology,C005,Tuesday,16:00-17:00,Fall2024,0.72,24
+350,T014,Economics,C009,Thursday,9:00-10:00,Fall2023,0.82,32
+351,T003,Computer Science,C014,Tuesday,11:00-12:00,Spring2024,0.68,22
+352,T002,English,C007,Friday,15:00-16:00,Fall2024,0.73,39
+353,T007,Physical Education,C012,Friday,9:00-10:00,Fall2024,0.95,37
+354,T011,English,C015,Tuesday,12:00-13:00,Fall2023,0.38,26
+355,T016,Biology,C012,Tuesday,15:00-16:00,Fall2024,0.55,42
+356,T018,History,C013,Tuesday,12:00-13:00,Spring2024,0.67,32
+357,T010,English,C006,Thursday,14:00-15:00,Fall2024,0.76,35
+358,T016,History,C015,Thursday,9:00-10:00,Fall2023,0.92,31
+359,T008,Chemistry,C001,Wednesday,12:00-13:00,Spring2024,0.32,37
+360,T010,Chemistry,C004,Friday,14:00-15:00,Spring2024,0.79,27
+361,T016,Economics,C011,Thursday,14:00-15:00,Fall2024,0.83,30
+362,T016,Computer Science,C003,Wednesday,16:00-17:00,Fall2024,0.83,45
+363,T018,Computer Science,C003,Wednesday,10:00-11:00,Fall2024,0.66,40
+364,T003,Mathematics,C013,Monday,14:00-15:00,Fall2023,0.51,33
+365,T003,Chemistry,C001,Tuesday,16:00-17:00,Fall2023,0.75,36
+366,T020,Computer Science,C011,Thursday,11:00-12:00,Spring2024,0.62,20
+367,T001,Mathematics,C009,Monday,14:00-15:00,Fall2024,0.72,28
+368,T014,Chemistry,C002,Friday,11:00-12:00,Fall2023,0.61,36
+369,T017,English,C014,Tuesday,10:00-11:00,Spring2024,0.68,28
+370,T013,Computer Science,C010,Thursday,9:00-10:00,Fall2023,0.75,42
+371,T003,Mathematics,C002,Tuesday,11:00-12:00,Spring2024,0.87,32
+372,T001,Chemistry,C002,Thursday,14:00-15:00,Spring2024,0.69,33
+373,T004,Economics,C015,Wednesday,14:00-15:00,Fall2023,0.89,27
+374,T019,Computer Science,C005,Tuesday,16:00-17:00,Fall2023,0.78,22
+375,T002,Chemistry,C015,Wednesday,14:00-15:00,Spring2024,0.73,20
+376,T013,Physics,C005,Tuesday,14:00-15:00,Fall2023,0.56,38
+377,T013,Economics,C006,Tuesday,14:00-15:00,Spring2024,0.83,44
+378,T003,Economics,C012,Tuesday,16:00-17:00,Spring2024,0.9,21
+379,T003,History,C010,Monday,12:00-13:00,Fall2024,0.39,39
+380,T009,Computer Science,C008,Thursday,16:00-17:00,Fall2023,0.63,31
+381,T019,Geography,C002,Friday,12:00-13:00,Fall2024,0.47,29
+382,T009,Chemistry,C007,Tuesday,15:00-16:00,Fall2024,0.53,45
+383,T012,Physics,C002,Tuesday,15:00-16:00,Fall2023,0.66,29
+384,T004,Chemistry,C002,Thursday,11:00-12:00,Fall2023,0.9,33
+385,T014,Physics,C001,Thursday,14:00-15:00,Fall2023,0.72,31
+386,T011,Geography,C001,Friday,9:00-10:00,Spring2024,0.84,33
+387,T018,Biology,C010,Thursday,16:00-17:00,Fall2024,0.53,25
+388,T010,English,C008,Thursday,10:00-11:00,Fall2023,0.66,22
+389,T010,Computer Science,C013,Tuesday,12:00-13:00,Fall2023,0.41,31
+390,T016,Physical Education,C010,Wednesday,10:00-11:00,Fall2023,0.89,34
+391,T013,History,C014,Monday,10:00-11:00,Fall2024,0.72,32
+392,T020,Chemistry,C005,Wednesday,12:00-13:00,Spring2024,0.43,39
+393,T013,History,C005,Tuesday,12:00-13:00,Fall2024,0.43,42
+394,T011,Geography,C005,Thursday,14:00-15:00,Spring2024,0.81,31
+395,T018,Chemistry,C011,Monday,14:00-15:00,Fall2024,0.58,20
+396,T010,Physics,C014,Thursday,15:00-16:00,Spring2024,0.58,41
+397,T008,English,C011,Thursday,10:00-11:00,Fall2023,0.85,42
+398,T015,Physical Education,C008,Thursday,16:00-17:00,Fall2024,0.65,32
+399,T014,Economics,C001,Friday,14:00-15:00,Spring2024,0.87,42
+400,T003,Physics,C013,Friday,14:00-15:00,Fall2023,0.76,41
+401,T002,Physical Education,C011,Wednesday,10:00-11:00,Fall2024,0.86,40
+402,T014,Physics,C001,Thursday,16:00-17:00,Fall2023,0.63,28
+403,T018,Physical Education,C012,Tuesday,14:00-15:00,Fall2024,0.8,27
+404,T019,Economics,C003,Thursday,11:00-12:00,Spring2024,0.76,20
+405,T003,Physics,C014,Thursday,9:00-10:00,Fall2024,0.72,24
+406,T007,Economics,C008,Wednesday,11:00-12:00,Spring2024,0.74,35
+407,T015,History,C002,Monday,12:00-13:00,Spring2024,0.59,21
+408,T004,Chemistry,C015,Monday,9:00-10:00,Fall2024,0.94,27
+409,T011,Economics,C007,Friday,10:00-11:00,Spring2024,0.82,27
+410,T014,Geography,C001,Thursday,15:00-16:00,Fall2024,0.57,39
+411,T013,Mathematics,C012,Tuesday,12:00-13:00,Fall2023,0.54,26
+412,T003,Physical Education,C002,Wednesday,16:00-17:00,Fall2024,0.78,25
+413,T004,English,C011,Wednesday,11:00-12:00,Spring2024,0.68,36
+414,T013,Physical Education,C002,Wednesday,14:00-15:00,Spring2024,0.66,31
+415,T010,Physical Education,C010,Thursday,14:00-15:00,Fall2023,0.57,41
+416,T010,Physics,C003,Tuesday,11:00-12:00,Spring2024,0.65,42
+417,T020,Chemistry,C010,Tuesday,14:00-15:00,Spring2024,0.66,33
+418,T006,Economics,C003,Tuesday,12:00-13:00,Spring2024,0.55,29
+419,T015,Physical Education,C001,Tuesday,10:00-11:00,Spring2024,0.73,20
+420,T013,Economics,C009,Thursday,10:00-11:00,Fall2024,0.68,35
+421,T015,Computer Science,C003,Thursday,15:00-16:00,Fall2023,0.7,38
+422,T010,Mathematics,C005,Monday,16:00-17:00,Fall2023,0.8,37
+423,T019,Computer Science,C009,Wednesday,10:00-11:00,Fall2024,0.91,23
+424,T018,History,C009,Friday,9:00-10:00,Fall2023,0.71,44
+425,T014,Physics,C012,Thursday,14:00-15:00,Fall2024,0.59,44
+426,T002,Computer Science,C005,Tuesday,11:00-12:00,Spring2024,0.95,22
+427,T008,Biology,C013,Thursday,16:00-17:00,Fall2024,0.9,38
+428,T014,Chemistry,C010,Wednesday,16:00-17:00,Fall2023,0.78,45
+429,T002,Physical Education,C006,Tuesday,16:00-17:00,Fall2024,0.58,28
+430,T010,English,C010,Friday,14:00-15:00,Spring2024,0.57,36
+431,T014,Mathematics,C005,Monday,10:00-11:00,Fall2024,0.99,24
+432,T011,Biology,C013,Tuesday,10:00-11:00,Fall2024,0.66,32
+433,T009,Geography,C007,Thursday,10:00-11:00,Spring2024,0.83,22
+434,T009,History,C008,Monday,12:00-13:00,Spring2024,0.51,30
+435,T003,Computer Science,C011,Friday,9:00-10:00,Fall2024,0.95,42
+436,T018,Geography,C004,Wednesday,16:00-17:00,Spring2024,0.53,26
+437,T010,History,C009,Thursday,11:00-12:00,Fall2024,0.73,24
+438,T011,Mathematics,C001,Friday,16:00-17:00,Fall2023,0.59,40
+439,T006,Computer Science,C008,Thursday,9:00-10:00,Fall2023,0.65,33
+440,T010,Chemistry,C014,Tuesday,15:00-16:00,Spring2024,0.86,22
+441,T006,Mathematics,C007,Wednesday,11:00-12:00,Fall2024,0.63,29
+442,T004,Mathematics,C004,Tuesday,12:00-13:00,Spring2024,0.56,22
+443,T015,Mathematics,C001,Tuesday,14:00-15:00,Fall2024,0.59,30
+444,T005,Computer Science,C002,Monday,16:00-17:00,Fall2023,0.67,32
+445,T004,History,C006,Monday,15:00-16:00,Spring2024,0.82,24
+446,T005,Chemistry,C002,Thursday,16:00-17:00,Fall2024,0.83,38
+447,T015,History,C012,Monday,14:00-15:00,Fall2023,0.76,40
+448,T015,Biology,C002,Tuesday,12:00-13:00,Fall2023,0.55,24
+449,T012,Geography,C006,Monday,14:00-15:00,Fall2023,0.79,27
+450,T018,Physical Education,C010,Wednesday,15:00-16:00,Fall2024,0.53,39
+451,T001,English,C004,Wednesday,16:00-17:00,Fall2024,0.88,39
+452,T010,Mathematics,C013,Friday,10:00-11:00,Fall2023,0.9,35
+453,T020,Physics,C009,Thursday,9:00-10:00,Fall2023,0.7,31
+454,T019,Geography,C006,Wednesday,10:00-11:00,Fall2024,0.75,41
+455,T003,Mathematics,C010,Tuesday,16:00-17:00,Fall2023,0.69,20
+456,T002,Geography,C009,Wednesday,10:00-11:00,Spring2024,0.62,40
+457,T013,Physics,C011,Friday,16:00-17:00,Fall2024,0.57,37
+458,T010,Physics,C009,Friday,10:00-11:00,Fall2023,0.71,45
+459,T019,Physics,C005,Tuesday,14:00-15:00,Fall2024,0.63,33
+460,T014,Physics,C008,Tuesday,9:00-10:00,Fall2024,0.7,39
+461,T006,Physics,C001,Monday,11:00-12:00,Fall2024,0.87,24
+462,T012,Economics,C009,Monday,10:00-11:00,Fall2024,0.8,28
+463,T009,Physics,C013,Tuesday,11:00-12:00,Fall2023,0.65,30
+464,T009,Physical Education,C011,Thursday,11:00-12:00,Fall2023,0.81,35
+465,T016,Physical Education,C003,Thursday,14:00-15:00,Spring2024,0.64,25
+466,T019,Physics,C004,Wednesday,16:00-17:00,Fall2024,0.54,36
+467,T001,Biology,C001,Monday,9:00-10:00,Spring2024,0.94,31
+468,T002,Economics,C013,Thursday,10:00-11:00,Fall2024,0.67,43
+469,T014,History,C005,Thursday,10:00-11:00,Fall2023,0.73,38
+470,T002,Chemistry,C004,Wednesday,9:00-10:00,Fall2024,0.8,21
+471,T010,English,C006,Thursday,9:00-10:00,Fall2023,0.95,37
+472,T010,Physical Education,C013,Thursday,9:00-10:00,Spring2024,0.75,43
+473,T019,Computer Science,C013,Friday,10:00-11:00,Fall2023,0.79,43
+474,T005,Mathematics,C015,Friday,16:00-17:00,Spring2024,0.72,20
+475,T001,History,C001,Tuesday,14:00-15:00,Fall2024,0.64,32
+476,T008,Geography,C008,Wednesday,9:00-10:00,Fall2023,0.68,24
+477,T008,Economics,C007,Wednesday,9:00-10:00,Fall2024,0.62,31
+478,T004,Economics,C003,Thursday,15:00-16:00,Fall2024,0.53,32
+479,T014,Chemistry,C004,Monday,14:00-15:00,Spring2024,0.73,28
+480,T011,History,C008,Wednesday,16:00-17:00,Spring2024,0.66,27
+481,T019,Physics,C003,Monday,10:00-11:00,Fall2023,0.65,25
+482,T004,Economics,C006,Thursday,12:00-13:00,Fall2023,0.43,34
+483,T004,Physics,C003,Wednesday,12:00-13:00,Fall2024,0.41,29
+484,T011,Chemistry,C002,Friday,9:00-10:00,Fall2024,0.69,27
+485,T010,English,C014,Wednesday,12:00-13:00,Fall2023,0.51,20
+486,T018,Biology,C002,Thursday,16:00-17:00,Spring2024,0.68,23
+487,T008,Chemistry,C004,Tuesday,9:00-10:00,Spring2024,0.6,31
+488,T003,Mathematics,C002,Monday,14:00-15:00,Fall2023,0.73,40
+489,T011,Physics,C001,Thursday,16:00-17:00,Spring2024,0.55,21
+490,T013,Computer Science,C001,Tuesday,14:00-15:00,Spring2024,0.67,41
+491,T006,English,C005,Thursday,10:00-11:00,Spring2024,0.74,24
+492,T008,English,C008,Monday,14:00-15:00,Spring2024,0.75,37
+493,T013,Chemistry,C007,Thursday,9:00-10:00,Fall2023,0.64,40
+494,T018,Mathematics,C007,Friday,10:00-11:00,Fall2024,0.85,31
+495,T012,Physical Education,C009,Thursday,14:00-15:00,Spring2024,0.81,32
+496,T020,Biology,C001,Wednesday,10:00-11:00,Spring2024,0.61,21
+497,T019,Biology,C003,Thursday,14:00-15:00,Fall2023,0.64,27
+498,T002,Biology,C010,Tuesday,11:00-12:00,Spring2024,0.81,31
+499,T011,History,C015,Tuesday,10:00-11:00,Fall2024,0.69,20
+500,T019,Biology,C014,Wednesday,14:00-15:00,Spring2024,0.73,37

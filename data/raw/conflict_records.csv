@@ -1,0 +1,301 @@
+schedule_id,teacher_id,subject_id,classroom_id,day,time_slot,conflict_occurred,conflict_type,semester
+1,T010,Physical Education,C001,Tuesday,12:00-13:00,1,classroom_unavailable,Fall2023
+2,T001,Physical Education,C001,Friday,12:00-13:00,0,none,Fall2023
+3,T005,History,C003,Wednesday,15:00-16:00,0,none,Fall2023
+4,T001,Physics,C012,Tuesday,14:00-15:00,0,none,Fall2024
+5,T012,Geography,C012,Monday,11:00-12:00,0,none,Fall2024
+6,T004,Geography,C006,Wednesday,11:00-12:00,1,classroom_unavailable,Fall2024
+7,T016,Physical Education,C012,Wednesday,10:00-11:00,0,none,Spring2024
+8,T008,English,C003,Friday,16:00-17:00,0,none,Fall2023
+9,T006,Physical Education,C010,Monday,15:00-16:00,0,none,Fall2023
+10,T006,Physical Education,C015,Friday,11:00-12:00,0,none,Fall2023
+11,T019,Physics,C003,Monday,12:00-13:00,0,none,Fall2023
+12,T012,Physics,C011,Wednesday,10:00-11:00,0,none,Fall2024
+13,T011,History,C005,Thursday,9:00-10:00,1,teacher_double_booked,Spring2024
+14,T004,Geography,C007,Monday,9:00-10:00,0,none,Fall2023
+15,T014,Physics,C006,Thursday,12:00-13:00,0,none,Spring2024
+16,T019,English,C008,Tuesday,10:00-11:00,1,teacher_double_booked,Fall2023
+17,T011,Geography,C002,Wednesday,9:00-10:00,0,none,Fall2023
+18,T003,Physical Education,C006,Friday,9:00-10:00,0,none,Spring2024
+19,T001,Geography,C003,Thursday,15:00-16:00,0,none,Fall2023
+20,T002,Geography,C004,Monday,11:00-12:00,0,none,Fall2024
+21,T018,Physics,C011,Friday,11:00-12:00,1,classroom_unavailable,Fall2023
+22,T013,History,C014,Friday,14:00-15:00,1,teacher_double_booked,Fall2023
+23,T014,Physical Education,C014,Monday,11:00-12:00,0,none,Spring2024
+24,T007,Physics,C004,Monday,9:00-10:00,1,teacher_unavailable,Spring2024
+25,T004,English,C007,Wednesday,16:00-17:00,0,none,Fall2023
+26,T018,History,C006,Thursday,10:00-11:00,0,none,Fall2023
+27,T015,English,C008,Monday,11:00-12:00,1,classroom_unavailable,Fall2024
+28,T002,Physics,C012,Tuesday,16:00-17:00,0,none,Fall2024
+29,T012,Economics,C013,Friday,12:00-13:00,0,none,Fall2023
+30,T013,Computer Science,C009,Friday,12:00-13:00,0,none,Fall2024
+31,T008,Economics,C002,Thursday,11:00-12:00,1,teacher_double_booked,Fall2024
+32,T017,Chemistry,C010,Friday,15:00-16:00,1,classroom_conflict,Fall2023
+33,T007,Biology,C001,Tuesday,10:00-11:00,1,classroom_conflict,Fall2024
+34,T005,Physics,C006,Friday,11:00-12:00,0,none,Fall2023
+35,T013,English,C009,Friday,12:00-13:00,0,none,Fall2024
+36,T015,Economics,C012,Monday,16:00-17:00,0,none,Spring2024
+37,T004,Physical Education,C003,Thursday,10:00-11:00,0,none,Fall2023
+38,T004,Economics,C002,Friday,16:00-17:00,0,none,Spring2024
+39,T014,Physical Education,C011,Wednesday,12:00-13:00,0,none,Spring2024
+40,T002,Mathematics,C007,Tuesday,11:00-12:00,1,classroom_conflict,Spring2024
+41,T011,English,C012,Tuesday,9:00-10:00,0,none,Spring2024
+42,T001,English,C013,Wednesday,16:00-17:00,0,none,Spring2024
+43,T004,Computer Science,C005,Tuesday,10:00-11:00,0,none,Spring2024
+44,T009,Biology,C011,Thursday,14:00-15:00,1,classroom_conflict,Spring2024
+45,T016,Economics,C006,Friday,16:00-17:00,0,none,Fall2023
+46,T003,Economics,C009,Wednesday,15:00-16:00,0,none,Fall2024
+47,T001,Mathematics,C015,Tuesday,10:00-11:00,0,none,Fall2023
+48,T002,Biology,C015,Thursday,9:00-10:00,0,none,Spring2024
+49,T012,Physics,C007,Thursday,14:00-15:00,0,none,Fall2024
+50,T001,Chemistry,C008,Tuesday,11:00-12:00,0,none,Spring2024
+51,T019,Physics,C006,Friday,11:00-12:00,1,teacher_unavailable,Spring2024
+52,T001,Biology,C003,Thursday,9:00-10:00,0,none,Fall2023
+53,T008,Mathematics,C011,Tuesday,11:00-12:00,1,teacher_double_booked,Spring2024
+54,T005,Physical Education,C013,Tuesday,14:00-15:00,1,teacher_unavailable,Spring2024
+55,T009,English,C014,Thursday,12:00-13:00,0,none,Fall2023
+56,T015,Geography,C009,Wednesday,15:00-16:00,0,none,Fall2024
+57,T004,History,C011,Monday,14:00-15:00,0,none,Fall2024
+58,T020,Computer Science,C005,Friday,11:00-12:00,0,none,Fall2023
+59,T011,English,C006,Wednesday,15:00-16:00,0,none,Fall2024
+60,T010,Mathematics,C009,Tuesday,10:00-11:00,0,none,Fall2024
+61,T013,Computer Science,C003,Wednesday,15:00-16:00,0,none,Spring2024
+62,T009,Physical Education,C007,Thursday,12:00-13:00,0,none,Fall2024
+63,T019,Economics,C012,Tuesday,11:00-12:00,0,none,Fall2024
+64,T016,Economics,C005,Wednesday,14:00-15:00,0,none,Fall2023
+65,T010,Economics,C003,Monday,12:00-13:00,0,none,Fall2023
+66,T011,Geography,C006,Monday,10:00-11:00,1,teacher_unavailable,Spring2024
+67,T012,Computer Science,C005,Wednesday,14:00-15:00,1,teacher_double_booked,Fall2023
+68,T019,Economics,C002,Friday,14:00-15:00,1,classroom_unavailable,Fall2023
+69,T013,Chemistry,C007,Friday,11:00-12:00,1,classroom_unavailable,Fall2023
+70,T011,Computer Science,C015,Thursday,14:00-15:00,0,none,Fall2023
+71,T011,Chemistry,C002,Tuesday,16:00-17:00,0,none,Spring2024
+72,T002,Physical Education,C005,Monday,12:00-13:00,1,classroom_unavailable,Fall2023
+73,T016,Geography,C010,Monday,10:00-11:00,1,classroom_conflict,Spring2024
+74,T016,History,C001,Thursday,9:00-10:00,0,none,Fall2023
+75,T011,Biology,C001,Friday,10:00-11:00,0,none,Fall2023
+76,T012,Chemistry,C002,Wednesday,10:00-11:00,1,teacher_unavailable,Fall2023
+77,T002,Physical Education,C008,Wednesday,11:00-12:00,0,none,Fall2024
+78,T011,Computer Science,C003,Thursday,15:00-16:00,0,none,Spring2024
+79,T007,Chemistry,C007,Tuesday,16:00-17:00,1,classroom_unavailable,Fall2023
+80,T001,Geography,C003,Friday,14:00-15:00,1,teacher_double_booked,Fall2024
+81,T009,Mathematics,C001,Friday,14:00-15:00,0,none,Fall2024
+82,T004,Geography,C012,Monday,9:00-10:00,1,classroom_conflict,Fall2023
+83,T018,English,C012,Wednesday,12:00-13:00,1,teacher_double_booked,Spring2024
+84,T004,Chemistry,C010,Friday,11:00-12:00,0,none,Spring2024
+85,T004,Physics,C010,Friday,15:00-16:00,1,teacher_double_booked,Spring2024
+86,T007,History,C013,Friday,10:00-11:00,1,classroom_unavailable,Fall2024
+87,T014,Biology,C001,Wednesday,10:00-11:00,0,none,Fall2024
+88,T016,Physics,C001,Wednesday,10:00-11:00,1,teacher_double_booked,Fall2024
+89,T016,Physics,C013,Tuesday,9:00-10:00,0,none,Spring2024
+90,T008,Chemistry,C005,Thursday,11:00-12:00,1,teacher_double_booked,Fall2023
+91,T010,Physics,C011,Wednesday,16:00-17:00,0,none,Fall2023
+92,T002,Chemistry,C003,Monday,16:00-17:00,0,none,Spring2024
+93,T012,Physics,C005,Thursday,14:00-15:00,0,none,Spring2024
+94,T011,Computer Science,C007,Tuesday,9:00-10:00,0,none,Spring2024
+95,T013,Chemistry,C007,Thursday,16:00-17:00,0,none,Fall2023
+96,T005,Physical Education,C003,Monday,16:00-17:00,1,classroom_conflict,Fall2024
+97,T015,Physical Education,C007,Tuesday,14:00-15:00,0,none,Fall2023
+98,T005,Computer Science,C002,Thursday,12:00-13:00,0,none,Fall2023
+99,T003,History,C006,Wednesday,15:00-16:00,1,classroom_unavailable,Fall2024
+100,T017,Biology,C007,Friday,9:00-10:00,0,none,Spring2024
+101,T012,Physical Education,C014,Thursday,10:00-11:00,0,none,Fall2023
+102,T001,Chemistry,C014,Tuesday,14:00-15:00,1,classroom_conflict,Fall2023
+103,T016,Mathematics,C006,Wednesday,10:00-11:00,0,none,Fall2024
+104,T008,Biology,C007,Friday,15:00-16:00,0,none,Fall2023
+105,T015,Computer Science,C010,Thursday,16:00-17:00,0,none,Spring2024
+106,T011,Physics,C012,Monday,12:00-13:00,0,none,Spring2024
+107,T014,Physical Education,C009,Monday,14:00-15:00,1,teacher_double_booked,Fall2024
+108,T010,Computer Science,C004,Friday,14:00-15:00,0,none,Spring2024
+109,T012,History,C004,Monday,16:00-17:00,0,none,Fall2024
+110,T020,Computer Science,C012,Friday,12:00-13:00,0,none,Fall2023
+111,T004,English,C006,Tuesday,9:00-10:00,0,none,Fall2024
+112,T017,Computer Science,C002,Wednesday,15:00-16:00,1,classroom_unavailable,Fall2023
+113,T014,Geography,C010,Monday,11:00-12:00,1,teacher_double_booked,Fall2023
+114,T015,Mathematics,C006,Tuesday,15:00-16:00,1,classroom_conflict,Fall2024
+115,T019,Physical Education,C015,Monday,16:00-17:00,0,none,Fall2024
+116,T005,Economics,C009,Thursday,9:00-10:00,0,none,Spring2024
+117,T019,Chemistry,C013,Thursday,14:00-15:00,0,none,Fall2024
+118,T019,Physical Education,C014,Tuesday,15:00-16:00,1,classroom_conflict,Fall2024
+119,T011,Biology,C007,Friday,12:00-13:00,0,none,Spring2024
+120,T013,Chemistry,C008,Wednesday,11:00-12:00,0,none,Spring2024
+121,T020,History,C014,Friday,11:00-12:00,0,none,Fall2024
+122,T018,English,C004,Tuesday,10:00-11:00,0,none,Fall2024
+123,T012,Chemistry,C011,Tuesday,15:00-16:00,0,none,Fall2024
+124,T018,Economics,C002,Wednesday,15:00-16:00,0,none,Spring2024
+125,T019,Economics,C012,Friday,15:00-16:00,0,none,Spring2024
+126,T014,Mathematics,C002,Monday,14:00-15:00,1,classroom_unavailable,Fall2024
+127,T002,English,C013,Tuesday,11:00-12:00,0,none,Fall2024
+128,T009,English,C001,Tuesday,16:00-17:00,0,none,Fall2023
+129,T018,Economics,C014,Monday,11:00-12:00,1,classroom_unavailable,Spring2024
+130,T008,English,C013,Friday,16:00-17:00,0,none,Fall2024
+131,T002,History,C007,Thursday,12:00-13:00,0,none,Fall2024
+132,T002,Biology,C005,Monday,15:00-16:00,1,classroom_conflict,Fall2024
+133,T012,Biology,C012,Friday,14:00-15:00,0,none,Spring2024
+134,T015,Economics,C002,Tuesday,15:00-16:00,1,classroom_unavailable,Fall2023
+135,T013,Chemistry,C005,Monday,12:00-13:00,0,none,Fall2023
+136,T019,Chemistry,C006,Wednesday,9:00-10:00,0,none,Fall2023
+137,T005,Physical Education,C001,Wednesday,14:00-15:00,0,none,Fall2024
+138,T010,Physics,C010,Thursday,16:00-17:00,0,none,Fall2024
+139,T011,Economics,C003,Friday,10:00-11:00,0,none,Fall2023
+140,T014,Biology,C007,Friday,14:00-15:00,1,classroom_unavailable,Fall2024
+141,T011,Economics,C005,Wednesday,11:00-12:00,1,classroom_conflict,Fall2024
+142,T001,Physical Education,C006,Monday,15:00-16:00,0,none,Fall2024
+143,T008,Physics,C015,Monday,15:00-16:00,0,none,Spring2024
+144,T009,Economics,C005,Friday,15:00-16:00,1,teacher_unavailable,Fall2024
+145,T015,Biology,C005,Thursday,9:00-10:00,0,none,Spring2024
+146,T017,Economics,C003,Monday,9:00-10:00,0,none,Fall2024
+147,T001,Biology,C011,Monday,10:00-11:00,0,none,Fall2024
+148,T014,Geography,C009,Monday,10:00-11:00,0,none,Fall2024
+149,T003,Mathematics,C008,Tuesday,9:00-10:00,0,none,Fall2023
+150,T003,Physical Education,C013,Monday,10:00-11:00,1,teacher_double_booked,Fall2023
+151,T009,Geography,C008,Thursday,12:00-13:00,0,none,Spring2024
+152,T001,Physical Education,C002,Thursday,15:00-16:00,0,none,Fall2023
+153,T019,English,C014,Monday,15:00-16:00,1,teacher_double_booked,Fall2024
+154,T010,Computer Science,C005,Friday,9:00-10:00,0,none,Spring2024
+155,T013,Chemistry,C003,Monday,12:00-13:00,0,none,Fall2024
+156,T013,Mathematics,C011,Friday,11:00-12:00,1,teacher_unavailable,Fall2024
+157,T018,Economics,C001,Tuesday,9:00-10:00,1,classroom_conflict,Fall2024
+158,T003,History,C012,Wednesday,10:00-11:00,0,none,Fall2023
+159,T014,Biology,C003,Friday,10:00-11:00,1,teacher_unavailable,Fall2023
+160,T006,Economics,C001,Friday,16:00-17:00,0,none,Spring2024
+161,T018,Biology,C011,Monday,11:00-12:00,1,teacher_double_booked,Fall2024
+162,T019,Physics,C006,Thursday,11:00-12:00,1,classroom_unavailable,Spring2024
+163,T020,Physical Education,C006,Monday,10:00-11:00,1,teacher_unavailable,Fall2024
+164,T010,History,C010,Friday,10:00-11:00,0,none,Spring2024
+165,T006,Geography,C004,Monday,11:00-12:00,0,none,Spring2024
+166,T012,Computer Science,C012,Tuesday,15:00-16:00,0,none,Spring2024
+167,T015,Physics,C005,Wednesday,16:00-17:00,0,none,Fall2023
+168,T020,Chemistry,C005,Monday,16:00-17:00,0,none,Fall2024
+169,T007,Physics,C015,Wednesday,15:00-16:00,0,none,Fall2023
+170,T017,Physical Education,C010,Monday,16:00-17:00,0,none,Fall2023
+171,T002,Economics,C009,Friday,11:00-12:00,0,none,Spring2024
+172,T005,Physical Education,C004,Wednesday,12:00-13:00,0,none,Fall2024
+173,T010,Geography,C009,Tuesday,12:00-13:00,0,none,Spring2024
+174,T017,Physical Education,C004,Monday,15:00-16:00,0,none,Fall2024
+175,T006,Computer Science,C008,Friday,10:00-11:00,1,classroom_unavailable,Spring2024
+176,T002,History,C008,Tuesday,16:00-17:00,1,teacher_unavailable,Fall2023
+177,T002,Geography,C015,Tuesday,14:00-15:00,0,none,Spring2024
+178,T015,Economics,C011,Monday,9:00-10:00,0,none,Fall2024
+179,T009,Geography,C009,Wednesday,14:00-15:00,0,none,Fall2024
+180,T013,Physics,C011,Wednesday,14:00-15:00,0,none,Fall2024
+181,T009,Computer Science,C009,Thursday,10:00-11:00,1,teacher_unavailable,Spring2024
+182,T020,Biology,C015,Monday,14:00-15:00,1,classroom_unavailable,Fall2023
+183,T017,Physical Education,C003,Wednesday,10:00-11:00,1,teacher_unavailable,Fall2024
+184,T004,Physics,C013,Tuesday,12:00-13:00,0,none,Spring2024
+185,T016,Mathematics,C010,Thursday,10:00-11:00,1,classroom_conflict,Fall2023
+186,T002,Physical Education,C010,Tuesday,14:00-15:00,1,teacher_double_booked,Fall2023
+187,T002,Physical Education,C015,Tuesday,11:00-12:00,1,classroom_conflict,Fall2024
+188,T001,Computer Science,C004,Wednesday,9:00-10:00,0,none,Spring2024
+189,T006,Physical Education,C007,Tuesday,16:00-17:00,0,none,Fall2023
+190,T020,History,C003,Friday,11:00-12:00,0,none,Spring2024
+191,T020,Chemistry,C004,Friday,9:00-10:00,0,none,Fall2023
+192,T001,Geography,C014,Tuesday,14:00-15:00,0,none,Fall2023
+193,T020,Physical Education,C008,Monday,10:00-11:00,0,none,Fall2023
+194,T018,Physical Education,C002,Friday,16:00-17:00,1,classroom_unavailable,Fall2024
+195,T001,Economics,C007,Thursday,14:00-15:00,1,teacher_double_booked,Spring2024
+196,T008,Physical Education,C013,Thursday,16:00-17:00,0,none,Fall2024
+197,T019,Physics,C003,Monday,12:00-13:00,1,classroom_unavailable,Spring2024
+198,T020,Physical Education,C005,Friday,12:00-13:00,1,teacher_double_booked,Fall2024
+199,T004,History,C007,Friday,9:00-10:00,0,none,Spring2024
+200,T012,English,C007,Monday,10:00-11:00,0,none,Spring2024
+201,T018,Geography,C006,Thursday,14:00-15:00,0,none,Fall2023
+202,T014,History,C009,Friday,16:00-17:00,0,none,Fall2024
+203,T018,Geography,C005,Thursday,11:00-12:00,0,none,Fall2024
+204,T005,Chemistry,C004,Monday,15:00-16:00,0,none,Fall2023
+205,T007,Economics,C013,Friday,12:00-13:00,0,none,Fall2024
+206,T002,Chemistry,C011,Tuesday,12:00-13:00,1,teacher_double_booked,Spring2024
+207,T020,Physics,C002,Thursday,9:00-10:00,1,teacher_unavailable,Fall2024
+208,T002,English,C010,Thursday,12:00-13:00,0,none,Fall2024
+209,T020,Computer Science,C014,Monday,16:00-17:00,1,classroom_conflict,Fall2023
+210,T007,Physical Education,C004,Friday,11:00-12:00,1,classroom_unavailable,Fall2023
+211,T002,Physics,C011,Wednesday,10:00-11:00,1,classroom_unavailable,Spring2024
+212,T013,Biology,C007,Wednesday,15:00-16:00,0,none,Fall2024
+213,T001,History,C009,Monday,9:00-10:00,1,teacher_unavailable,Spring2024
+214,T008,Physical Education,C008,Friday,10:00-11:00,0,none,Fall2023
+215,T009,Economics,C009,Tuesday,12:00-13:00,1,teacher_double_booked,Spring2024
+216,T011,Economics,C009,Monday,16:00-17:00,0,none,Fall2024
+217,T009,Biology,C010,Thursday,12:00-13:00,0,none,Spring2024
+218,T015,English,C014,Thursday,14:00-15:00,1,teacher_double_booked,Fall2023
+219,T013,Geography,C012,Tuesday,15:00-16:00,1,teacher_unavailable,Spring2024
+220,T017,Biology,C012,Friday,9:00-10:00,0,none,Spring2024
+221,T003,Physics,C012,Thursday,15:00-16:00,0,none,Fall2024
+222,T006,Chemistry,C006,Thursday,11:00-12:00,1,teacher_unavailable,Fall2024
+223,T007,English,C004,Thursday,15:00-16:00,1,classroom_unavailable,Fall2023
+224,T008,History,C004,Tuesday,16:00-17:00,0,none,Fall2023
+225,T004,Computer Science,C011,Monday,9:00-10:00,0,none,Fall2024
+226,T001,Physical Education,C014,Friday,9:00-10:00,0,none,Spring2024
+227,T016,Economics,C005,Friday,16:00-17:00,0,none,Spring2024
+228,T013,Computer Science,C010,Tuesday,16:00-17:00,1,classroom_conflict,Fall2024
+229,T002,Chemistry,C007,Friday,11:00-12:00,0,none,Spring2024
+230,T004,Mathematics,C006,Friday,12:00-13:00,0,none,Fall2024
+231,T007,Chemistry,C002,Thursday,14:00-15:00,1,teacher_unavailable,Fall2024
+232,T009,History,C008,Tuesday,11:00-12:00,0,none,Spring2024
+233,T006,History,C004,Thursday,12:00-13:00,0,none,Spring2024
+234,T013,Physical Education,C003,Wednesday,12:00-13:00,0,none,Fall2024
+235,T008,Economics,C005,Monday,15:00-16:00,0,none,Spring2024
+236,T013,Chemistry,C013,Tuesday,10:00-11:00,0,none,Spring2024
+237,T001,Computer Science,C008,Tuesday,12:00-13:00,1,teacher_unavailable,Spring2024
+238,T009,Chemistry,C010,Friday,16:00-17:00,1,teacher_double_booked,Fall2023
+239,T007,Computer Science,C014,Wednesday,12:00-13:00,0,none,Fall2024
+240,T011,English,C006,Wednesday,11:00-12:00,0,none,Spring2024
+241,T001,Physical Education,C006,Thursday,9:00-10:00,0,none,Fall2023
+242,T019,English,C011,Friday,15:00-16:00,0,none,Spring2024
+243,T011,Physics,C013,Friday,12:00-13:00,0,none,Spring2024
+244,T020,Chemistry,C011,Wednesday,12:00-13:00,0,none,Fall2024
+245,T011,Physics,C010,Thursday,15:00-16:00,0,none,Fall2023
+246,T006,English,C006,Wednesday,10:00-11:00,1,teacher_unavailable,Fall2024
+247,T013,History,C013,Wednesday,12:00-13:00,0,none,Fall2024
+248,T019,Chemistry,C007,Friday,12:00-13:00,1,teacher_double_booked,Fall2024
+249,T008,Biology,C012,Wednesday,15:00-16:00,0,none,Fall2023
+250,T013,Computer Science,C002,Monday,9:00-10:00,0,none,Fall2024
+251,T002,Physics,C007,Monday,16:00-17:00,0,none,Fall2023
+252,T009,Geography,C002,Friday,10:00-11:00,0,none,Spring2024
+253,T008,Chemistry,C005,Tuesday,15:00-16:00,0,none,Fall2023
+254,T017,History,C001,Tuesday,9:00-10:00,0,none,Spring2024
+255,T015,Physical Education,C009,Friday,11:00-12:00,1,classroom_unavailable,Fall2024
+256,T015,Economics,C009,Friday,12:00-13:00,0,none,Spring2024
+257,T012,Computer Science,C004,Thursday,14:00-15:00,0,none,Spring2024
+258,T012,Economics,C003,Thursday,11:00-12:00,1,teacher_double_booked,Fall2023
+259,T012,Computer Science,C009,Wednesday,12:00-13:00,1,classroom_conflict,Spring2024
+260,T001,Mathematics,C005,Thursday,16:00-17:00,0,none,Fall2024
+261,T012,Geography,C015,Tuesday,12:00-13:00,0,none,Fall2023
+262,T006,Geography,C007,Thursday,16:00-17:00,1,teacher_double_booked,Fall2024
+263,T008,English,C013,Friday,16:00-17:00,0,none,Spring2024
+264,T018,Chemistry,C004,Wednesday,12:00-13:00,0,none,Fall2023
+265,T010,English,C008,Monday,15:00-16:00,0,none,Fall2024
+266,T020,Economics,C006,Thursday,10:00-11:00,1,teacher_double_booked,Fall2023
+267,T006,Mathematics,C005,Monday,11:00-12:00,1,classroom_conflict,Fall2023
+268,T003,English,C008,Tuesday,9:00-10:00,1,classroom_conflict,Spring2024
+269,T012,Chemistry,C013,Thursday,15:00-16:00,1,teacher_double_booked,Fall2023
+270,T009,Biology,C009,Thursday,9:00-10:00,0,none,Spring2024
+271,T013,Geography,C013,Monday,9:00-10:00,0,none,Spring2024
+272,T008,Physics,C008,Monday,10:00-11:00,0,none,Fall2024
+273,T007,History,C011,Thursday,12:00-13:00,0,none,Fall2023
+274,T002,Biology,C002,Friday,14:00-15:00,1,teacher_unavailable,Spring2024
+275,T002,History,C004,Tuesday,9:00-10:00,0,none,Fall2023
+276,T006,Mathematics,C002,Wednesday,14:00-15:00,1,classroom_unavailable,Fall2023
+277,T019,Biology,C010,Thursday,15:00-16:00,1,teacher_double_booked,Fall2023
+278,T016,Mathematics,C010,Monday,15:00-16:00,0,none,Fall2023
+279,T012,Chemistry,C009,Tuesday,15:00-16:00,0,none,Spring2024
+280,T008,History,C013,Wednesday,14:00-15:00,0,none,Spring2024
+281,T007,Chemistry,C007,Monday,15:00-16:00,0,none,Spring2024
+282,T002,Economics,C008,Thursday,15:00-16:00,0,none,Fall2024
+283,T016,History,C003,Tuesday,14:00-15:00,0,none,Fall2024
+284,T015,Economics,C014,Wednesday,16:00-17:00,0,none,Fall2023
+285,T003,Economics,C008,Friday,10:00-11:00,1,teacher_unavailable,Spring2024
+286,T015,Chemistry,C011,Monday,16:00-17:00,0,none,Fall2023
+287,T020,Economics,C010,Wednesday,16:00-17:00,1,teacher_double_booked,Spring2024
+288,T007,Chemistry,C008,Friday,15:00-16:00,0,none,Fall2024
+289,T010,Physics,C011,Wednesday,12:00-13:00,0,none,Fall2024
+290,T003,Biology,C003,Monday,16:00-17:00,1,teacher_double_booked,Fall2023
+291,T016,Geography,C001,Tuesday,9:00-10:00,0,none,Fall2024
+292,T016,Mathematics,C012,Friday,14:00-15:00,0,none,Spring2024
+293,T008,Computer Science,C002,Friday,15:00-16:00,1,classroom_unavailable,Fall2023
+294,T015,Geography,C009,Monday,11:00-12:00,0,none,Spring2024
+295,T002,English,C009,Friday,11:00-12:00,1,teacher_double_booked,Fall2023
+296,T007,Economics,C002,Friday,9:00-10:00,0,none,Spring2024
+297,T007,Economics,C011,Tuesday,14:00-15:00,1,classroom_unavailable,Fall2024
+298,T018,Physical Education,C002,Thursday,15:00-16:00,0,none,Spring2024
+299,T015,Economics,C003,Thursday,9:00-10:00,0,none,Spring2024
+300,T017,Physical Education,C003,Wednesday,15:00-16:00,0,none,Spring2024
