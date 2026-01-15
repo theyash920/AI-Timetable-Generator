@@ -142,12 +142,17 @@ class ConflictPredictor:
         # Prepare features
         X = self.prepare_features(data, fit_encoders=False)
         
-        # Scale features (must match training)
-        X_scaled = self.scaler.transform(X)
+        # Scale features (must match training) - convert to DataFrame to preserve feature names
+        X_scaled = pd.DataFrame(
+            self.scaler.transform(X),
+            columns=X.columns,
+            index=X.index
+        )
         
         # Apply polynomial features if enabled
         if self.use_polynomial and self.poly is not None:
-            X_poly = self.poly.transform(X_scaled)
+            # Convert back to numpy array for polynomial features (match training format)
+            X_poly = self.poly.transform(X_scaled.values)
         else:
             X_poly = X_scaled
         

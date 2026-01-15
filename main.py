@@ -57,7 +57,7 @@ class AITimetableGenerator:
             max_retries: Maximum number of attempts before giving up
         """
         print("="*80)
-        print("GENERATING AI-POWERED TIMETABLE (100% ACCURACY MODE)")
+        print("GENERATING AI-POWERED TIMETABLE")
         print("="*80 + "\n")
         
         teachers = requirements['teachers']

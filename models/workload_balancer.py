@@ -109,8 +109,11 @@ class WorkloadBalancer:
         if not self.is_trained:
             raise Exception("Model not trained yet!")
         
-        # Prepare data
-        X = np.array([[total_hours, classes_taught, avg_class_size]])
+        # Prepare data - use DataFrame to preserve feature names
+        X = pd.DataFrame(
+            [[total_hours, classes_taught, avg_class_size]],
+            columns=['total_hours', 'classes_taught', 'avg_class_size']
+        )
         X_scaled = self.scaler.transform(X)
         
         # Predict cluster
