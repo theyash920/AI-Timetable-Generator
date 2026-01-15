@@ -14,7 +14,7 @@ import pickle
 
 # Try to import advanced libraries (optional but recommended)
 try:
-    from imblearn.over_sampling import SMOTE
+    from imblearn.over_sampling import SMOTE 
     SMOTE_AVAILABLE = True
 except ImportError:
     SMOTE_AVAILABLE = False

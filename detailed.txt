@@ -1,0 +1,97 @@
+PROJECT FILE DETAILS
+====================
+
+This document provides a detailed overview of each file in the AI Timetable Generator project, explaining its purpose and the specific AI/ML models implemented (excluding the venv directory).
+
+--------------------------------------------------------------------------------
+MODELS DIRECTORY (models/)
+--------------------------------------------------------------------------------
+
+1. models/conflict_detector.py
+   - PURPOSE: Detects whether a specific scheduling assignment (teacher, subject, classroom, time) results in a conflict.
+   - MODEL:
+     * Primary: XGBoostClassifier (if available) or RandomForestClassifier.
+     * Logic: Classification (Conflict vs. No Conflict).
+     * Key Features: Uses SMOTE (Synthetic Minority Over-sampling Technique) to handle class imbalance (conflicts are rare). Optimized for RECALL to ensure no conflict is missed.
+     * Inputs: Encoded teacher, subject, classroom, day, time_slot, plus engineered features like 'is_peak_hour', 'teacher_day_load', etc.
+
+2. models/conflict_predictor.py
+   - PURPOSE: Predicts the *probability* (risk level) of a conflict occurring for a given day and time slot before scheduling even happens. Used to identify "risky" slots.
+   - MODEL:
+     * Algorithm: Ridge Regression (Linear Regression with L2 regularization).
+     * Features: Polynomial features (degree=2) to capture non-linear relationships between time slots and conflict rates.
+     * Output: A float between 0.0 and 1.0 representing conflict rate.
+
+3. models/dynamic_adjuster.py
+   - PURPOSE: Handles dynamic rescheduling when a teacher becomes unavailable. Predicts the "success probability" of moving a class to a new slot.
+   - MODEL:
+     * Algorithm: RandomForestClassifier (or DecisionTreeClassifier).
+     * Logic: Predicts 'adjustment_success' based on factors like 'days_until_event', 'slot_distance' (how far the move is), and 'students_affected'.
+     * Functionality: Includes a greedy optimization algorithm to find the "best alternative slot" by maximizing the predicted success score.
+
+4. models/pattern_learner.py
+   - PURPOSE: learns historical scheduling patterns (teacher preferences, popular slots) to guide the initial schedule generation with heuristics.
+   - MODEL:
+     * Type: Rule-based / Heuristic Learning (Not a traditional deep learning model).
+     * Logic:
+       - Calculates 'quality_scores' for slot combinations based on historical success.
+       - Learns 'teacher_preferences' (e.g., Teacher A prefers mornings).
+       - Learns 'subject_patterns' (e.g., Math is better in the morning).
+
+5. models/workload_balancer.py
+   - PURPOSE: Analyzes and balances teacher workloads to prevent burnout or under-utilization.
+   - MODEL:
+     * Algorithm: Unsupervised Learning - KMeans Clustering.
+     * Logic: Clusters teachers into categories ('Light', 'Medium', 'Heavy') based on:
+       - Total hours taught
+       - Number of classes
+       - Average class size
+     * Optimization: Automatically selects the optimal number of clusters (K) using Silhouette analysis.
+
+--------------------------------------------------------------------------------
+UTILS DIRECTORY (utils/)
+--------------------------------------------------------------------------------
+
+6. utils/validator.py
+   - PURPOSE: The "Rule Engine" that enforces hard constraints. It is the final check for any generated timetable.
+   - MODEL: Rule-based logic (Deterministic).
+   - CHECKS:
+     * Teacher Double-Booking (One teacher, two places).
+     * Classroom Double-Booking.
+     * Student Group Conflicts (same class, two places).
+     * Teacher Daily Limits (max hours per day).
+   - OUTPUT: A list of critical conflicts and warnings, plus validation statistics.
+
+7. utils/helpers.py
+   - PURPOSE: Contains utility functions for formatting and printing data.
+   - CONTENT: Helper functions like `print_timetable` to display schedules in a readable grid format.
+
+--------------------------------------------------------------------------------
+ROOT DIRECTORY
+--------------------------------------------------------------------------------
+
+8. main.py
+   - PURPOSE: The central orchestration script. It integrates all the models to generate the final timetable.
+   - FLOW:
+     1. Loads all trained models (PatternLearner, ConflictDetector, etc.).
+     2. Generates a base timetable using PatternLearner ideas.
+     3. Uses ConflictDetector to validate every single slot assignment.
+     4. Uses Validator for final hard-constraint checking.
+     5. Uses WorkloadBalancer to check equity.
+     6. Demonstrates DynamicAdjuster by simulating a teacher unavailability.
+   - GUARANTEE: Uses a retry loop with random restarts to attempt to find a 100% valid schedule.
+
+9. train_models.py
+   - PURPOSE: A script to train all the 5 AI models at once.
+   - DETAILS: Loads raw CSV data from `data/raw/`, initializes each model class, calls their `.train()` method, and saves the trained artifacts (`.pkl` files) to `models/saved/`.
+
+10. test_system.py
+    - PURPOSE: A comprehensive test suite to verify all system components.
+    - DETAILS: Runs unit tests for each model (Pattern Learning, Conflict Detection, etc.) and integration tests for the Validator to ensure the system is working correctly.
+
+11. generate_datasets.py
+    - PURPOSE: A script to generate synthetic training data.
+    - DETAILS: Creates dummy CSV files (historical_timetables.csv, conflict_records.csv, etc.) so the models have something to train on if real data is missing.
+
+12. requirements.txt
+    - PURPOSE: Lists all Python library dependencies required to run the project (e.g., pandas, numpy, scikit-learn, xgboost).
